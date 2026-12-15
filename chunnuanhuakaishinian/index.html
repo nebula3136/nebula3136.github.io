@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春暖花开十年相伴论坛官网入口_春暖花开论坛社区_十年相伴交流论坛</title>
+<meta name="description" content="春暖花开十年相伴论坛官网入口，汇集十年社区交流内容，提供论坛入口指引、版块介绍、热门话题与活动资讯，陪伴用户温暖同行。">
+<meta name="keywords" content="春暖花开十年相伴论坛,春暖花开论坛,论坛官网入口,十年相伴社区">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="春暖花开十年相伴论坛官网入口">
+<meta property="og:description" content="春暖花开十年相伴论坛官网入口，十年社区交流平台，汇聚话题、活动与陪伴故事。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.chunnuanhuakai-forum.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "春暖花开十年相伴论坛",
+  "alternateName": "春暖花开十年相伴论坛官网入口",
+  "url": "https://www.chunnuanhuakai-forum.example/",
+  "description": "春暖花开十年相伴论坛官网入口，十年社区交流平台，提供版块导航、话题交流与活动资讯。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "春暖花开十年相伴论坛",
+    "foundingDate": "2016-03-01"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#1f7a6d;
+    --brand-dark:#12594f;
+    --brand-soft:#e3f3ef;
+    --accent:#e07a4f;
+    --accent-soft:#fbe8de;
+    --ink:#1d2b2a;
+    --ink-soft:#4d5f5d;
+    --line:#d6e4e0;
+    --bg:#f6faf9;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(18,89,79,.10);
+    --max:1160px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .wrap{width:min(92%,var(--max));margin:0 auto}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;color:var(--brand-dark);letter-spacing:.5px}
+  .logo .mark{
+    width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),#3aa896);
+    color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  }
+  nav.main ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+  nav.main a{font-size:.95rem;color:var(--ink-soft);font-weight:500;padding:6px 2px;border-bottom:2px solid transparent}
+  nav.main a:hover,nav.main a:focus{border-bottom-color:var(--brand);color:var(--brand-dark)}
+  .nav-tools{display:flex;align-items:center;gap:10px}
+  .search-box{display:flex;align-items:center;background:var(--brand-soft);border-radius:999px;padding:4px 6px 4px 14px}
+  .search-box input{
+    border:0;background:transparent;outline:none;font-size:.9rem;width:150px;color:var(--ink);font-family:inherit;
+  }
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;
+    padding:6px 14px;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .search-box button:hover{background:var(--brand-dark)}
+  .burger{
+    display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+    width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(155deg,#eaf7f4 0%,#f7fbfa 55%,#fdf1ea 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding:64px 0 56px}
+  .hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.35;margin:0 0 16px;color:var(--brand-dark);letter-spacing:.5px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p.lead{font-size:1.02rem;color:var(--ink-soft);margin:0 0 26px;max-width:52ch}
+  .tagbar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+  .tagbar span{
+    background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+    font-size:.82rem;padding:5px 12px;border-radius:999px;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 26px;
+    font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;font-family:inherit;transition:.22s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,122,109,.28)}
+  .btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+  .hero-art{position:relative}
+  .hero-art img{border-radius:22px;box-shadow:var(--shadow)}
+  .stat-float{
+    position:absolute;left:-14px;bottom:-18px;background:#fff;border-radius:14px;padding:12px 18px;
+    box-shadow:var(--shadow);border:1px solid var(--line);
+  }
+  .stat-float strong{display:block;font-size:1.3rem;color:var(--brand)}
+  .stat-float small{color:var(--ink-soft);font-size:.78rem}
+
+  /* 数据条 */
+  .stats{background:var(--brand-dark);color:#eaf6f3;padding:26px 0}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+  .stats-grid b{display:block;font-size:1.5rem;color:#fff;letter-spacing:.5px}
+  .stats-grid span{font-size:.85rem;opacity:.85}
+
+  /* 通用 Section */
+  section{padding:68px 0}
+  .sec-head{max-width:760px;margin-bottom:34px}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);
+    font-weight:700;margin-bottom:8px;text-transform:uppercase;
+  }
+  .sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 12px;color:var(--brand-dark);line-height:1.4}
+  .sec-head p{margin:0;color:var(--ink-soft)}
+
+  /* 版块卡片 */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 24px;transition:.25s;position:relative;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcdcd5}
+  .card .icon{
+    width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1.1rem;margin-bottom:14px;
+  }
+  .card h3{margin:0 0 8px;font-size:1.08rem;color:var(--brand-dark)}
+  .card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+  .card .meta{margin-top:14px;font-size:.8rem;color:#7e948f;display:flex;gap:14px;flex-wrap:wrap}
+
+  /* 话题列表 + 筛选 */
+  .filter-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:7px 18px;font-size:.87rem;cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .topic-list{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .topic{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;transition:.25s;
+  }
+  .topic:hover{border-color:#bcdcd5;box-shadow:0 6px 20px rgba(18,89,79,.08)}
+  .topic h3{margin:0 0 6px;font-size:1.02rem}
+  .topic h3 a{color:var(--brand-dark)}
+  .topic p{margin:0 0 12px;color:var(--ink-soft);font-size:.9rem}
+  .topic .row{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#7e948f;gap:10px;flex-wrap:wrap}
+  .like-btn{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:4px 12px;font-size:.8rem;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:5px;transition:.2s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent)}
+  .like-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#b75a33}
+  .empty-tip{display:none;grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:30px 0;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* 故事区 */
+  .story{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .story-grid img{border-radius:20px;box-shadow:var(--shadow)}
+  .timeline{list-style:none;margin:0;padding:0}
+  .timeline li{position:relative;padding:0 0 22px 26px;border-left:2px solid var(--line)}
+  .timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+  .timeline li::before{
+    content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;
+    background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+  }
+  .timeline b{display:block;color:var(--brand-dark);font-size:.98rem}
+  .timeline span{color:var(--ink-soft);font-size:.9rem}
+
+  /* 活动 */
+  .event-list{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .event{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s;
+  }
+  .event:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .event img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .event .body{padding:18px 20px}
+  .event .date{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+  .event h3{margin:6px 0 8px;font-size:1rem;color:var(--brand-dark)}
+  .event p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+  /* FAQ */
+  .faq{max-width:860px;margin:0 auto}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:18px 22px;font-size:.98rem;font-weight:600;
+    color:var(--brand-dark);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;align-items:center;gap:14px;
+  }
+  .faq-q .plus{color:var(--accent);font-size:1.2rem;transition:.25s;flex:0 0 auto}
+  .faq-item.open .plus{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px}
+  .faq-item.open .faq-a{max-height:320px;padding-bottom:18px}
+  .faq-a p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+  /* 入口区 */
+  .portal{
+    background:linear-gradient(135deg,var(--brand-dark),#1f7a6d 65%,#2a9b86);
+    color:#eaf6f3;border-radius:22px;padding:48px 40px;display:grid;grid-template-columns:1.3fr .7fr;gap:36px;align-items:center;
+  }
+  .portal h2{margin:0 0 12px;font-size:clamp(1.4rem,2.6vw,1.9rem);color:#fff}
+  .portal p{margin:0 0 20px;opacity:.92;font-size:.95rem}
+  .portal-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .portal .btn-primary{background:#fff;color:var(--brand-dark)}
+  .portal .btn-primary:hover{background:var(--accent-soft);color:var(--brand-dark)}
+  .portal .btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+  .portal .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.12);color:#fff}
+  .qr{background:#fff;border-radius:16px;padding:14px;text-align:center;color:var(--ink)}
+  .qr img{border-radius:8px;margin:0 auto 8px;width:132px}
+  .qr small{font-size:.75rem;color:var(--ink-soft)}
+
+  /* 评论 */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;max-width:860px;margin:0 auto}
+  .comment-box h3{margin:0 0 16px;font-size:1.05rem;color:var(--brand-dark)}
+  .comment-input{display:flex;gap:10px;flex-wrap:wrap}
+  .comment-input input{
+    flex:1 1 240px;padding:11px 16px;border:1px solid var(--line);border-radius:999px;
+    font-size:.92rem;font-family:inherit;outline:none;
+  }
+  .comment-input input:focus{border-color:var(--brand)}
+  .comment-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}
+  .comment-list li{background:var(--bg);border-radius:10px;padding:12px 16px;font-size:.9rem;color:var(--ink-soft)}
+  .comment-list li b{color:var(--brand-dark);display:block;font-size:.86rem;margin-bottom:2px}
+
+  /* 页脚 */
+  footer.site{background:#0f3f38;color:#c8ded9;padding:52px 0 26px;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px;margin-bottom:32px}
+  footer.site h4{color:#fff;font-size:.95rem;margin:0 0 14px}
+  footer.site a{color:#c8ded9;display:block;padding:4px 0;font-size:.87rem}
+  footer.site a:hover{color:#fff}
+  footer.site p{margin:0;font-size:.85rem;line-height:1.8;opacity:.85}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;opacity:.8}
+
+  /* Toast 与 回到顶部 */
+  .toast{
+    position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+    background:var(--brand-dark);color:#fff;padding:11px 24px;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:110;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-dark)}
+
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:32px;padding:48px 0 44px}
+    .hero-art{max-width:520px}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .event-list{grid-template-columns:repeat(2,1fr)}
+    .story-grid{grid-template-columns:1fr;gap:28px}
+    .portal{grid-template-columns:1fr;padding:38px 28px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:26px}
+  }
+  @media (max-width:768px){
+    .burger{display:flex}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 12px 22px rgba(18,89,79,.08);
+    }
+    nav.main.open{max-height:420px}
+    nav.main ul{flex-direction:column;gap:0;padding:8px 0}
+    nav.main a{display:block;padding:12px 22px;border-bottom:0}
+    .search-box input{width:104px}
+    .search-box button{padding:6px 11px}
+    .grid-3,.topic-list,.event-list{grid-template-columns:1fr}
+    section{padding:48px 0}
+    .hero h1{font-size:1.6rem}
+    .stat-float{left:6px;bottom:-14px;padding:10px 14px}
+    .foot-grid{grid-template-columns:1fr}
+    .navbar{flex-wrap:wrap}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="春暖花开十年相伴论坛首页">
+      <span class="mark" aria-hidden="true">春</span>
+      春暖花开十年相伴论坛
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#boards">社区版块</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#story">十年历程</a></li>
+        <li><a href="#events">线下活动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#portal">官网入口</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <label for="siteSearch" class="skip">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索话题 / 版块" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">春暖花开十年相伴论坛官网入口，与<em>同路人</em>温暖相遇</h1>
+        <p class="lead">从2016年的一次小小相聚，到如今覆盖多个城市的交流社区，春暖花开十年相伴论坛始终把“陪伴”放在第一位。这里汇集生活分享、兴趣交流与线下同行，为每一位新老朋友提供稳定、清晰、可信的官网入口指引。</p>
+        <div class="tagbar" aria-label="社区特色标签">
+          <span>十年社区沉淀</span>
+          <span>多城线下同行</span>
+          <span>兴趣版块交流</span>
+          <span>入口指引清晰</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#portal">查看官网入口指引</a>
+          <a class="btn btn-ghost" href="#boards">浏览社区版块</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="春暖花开十年相伴论坛社区成员围坐交流分享" width="900" height="600" loading="eager">
+        <div class="stat-float">
+          <strong>3,650+</strong>
+          <small>相伴同行的日子</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats" aria-label="社区数据概览">
+    <div class="wrap stats-grid">
+      <div><b>10 年</b><span>论坛持续运营时间</span></div>
+      <div><b>28 万+</b><span>累计注册交流成员</span></div>
+      <div><b>16 个</b><span>细分兴趣版块</span></div>
+      <div><b>120 场+</b><span>线上线下同行活动</span></div>
+    </div>
+  </div>
+
+  <!-- 版块 -->
+  <section id="boards" aria-labelledby="boardsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community Boards</span>
+        <h2 id="boardsTitle">春暖花开论坛的社区版块，让交流有去处</h2>
+        <p>十年相伴论坛把“可参与、可沉淀、可回访”作为版块设计原则。无论你是寻找官网入口的新朋友，还是长期活跃的老成员，都能在这里找到清晰的内容分区与稳定的交流节奏。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>相伴日常版</h3>
+          <p>记录四季变化与生活小事，分享读书、烹饪、园艺与通勤见闻。版块鼓励真实表达，帖子按时间与热度双维度展示，方便新成员快速了解论坛氛围。</p>
+          <div class="meta"><span>日均新帖 120+</span><span>活跃值 高</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>兴趣同好版</h3>
+          <p>覆盖摄影、徒步、手作、音乐与阅读等兴趣方向，十年相伴论坛的成员自发组织小组，围绕具体主题持续产出内容，形成了稳定而友好的交流圈层。</p>
+          <div class="meta"><span>兴趣小组 36 个</span><span>活跃值 高</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>城市同行版</h3>
+          <p>按城市划分的在地交流区，发布线下见面、公益同行与城市探索信息。官网入口页会同步当期城市版块的重点活动，帮助成员就近参与。</p>
+          <div class="meta"><span>覆盖城市 12 座</span><span>活跃值 中高</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>新人指引版</h3>
+          <p>为第一次接触春暖花开十年相伴论坛的朋友准备，包含官网入口说明、注册流程、版规要点与常见问题，减少摸索成本，让加入更从容。</p>
+          <div class="meta"><span>指引条目 48 条</span><span>活跃值 中</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>活动回顾版</h3>
+          <p>沉淀历次线下活动影像与文字记录，按年份归档。成员可在这里回看十年相伴论坛的成长轨迹，也能为下一场活动留下建议。</p>
+          <div class="meta"><span>回顾专辑 24 期</span><span>活跃值 中</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>意见与共建版</h3>
+          <p>关于版块设置、内容体验与入口指引的建议都可以在这里提出。论坛每月整理一次共建议题，公开回应进度，让社区在讨论中持续改进。</p>
+          <div class="meta"><span>月度议题 8 项</span><span>活跃值 中高</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 话题 + 筛选点赞 -->
+  <section id="topics" aria-labelledby="topicsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Hot Topics</span>
+        <h2 id="topicsTitle">本周热门话题，来自春暖花开十年相伴论坛</h2>
+        <p>以下话题由社区成员共同推选，涵盖入口指引、兴趣交流与城市同行。你可以按标签筛选，也可以为喜欢的话题点赞。</p>
+      </div>
+      <div class="filter-row" id="filterRow" role="group" aria-label="话题标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="入口" type="button">入口指引</button>
+        <button class="chip" data-filter="兴趣" type="button">兴趣交流</button>
+        <button class="chip" data-filter="城市" type="button">城市同行</button>
+        <button class="chip" data-filter="回顾" type="button">十年回顾</button>
+      </div>
+      <div class="topic-list" id="topicList">
+        <article class="topic" data-cat="入口">
+          <h3><a href="#portal">官网入口怎么找？一次讲清楚春暖花开十年相伴论坛的访问路径</a></h3>
+          <p>整理官网入口的常见访问方式与注意事项，帮助新朋友快速定位正确的论坛页面，避免走弯路。</p>
+          <div class="row"><span>新人指引版 · 2 小时前</span><button class="like-btn" type="button" data-like="86">♡ <i>86</i></button></div>
+        </article>
+        <article class="topic" data-cat="兴趣">
+          <h3><a href="#boards">摄影同好小组的四季征集：把春天放进相册</a></h3>
+          <p>兴趣同好版的四季影像计划正在进行，成员以城市街角与自然风景为主题持续投稿，互相点评。</p>
+          <div class="row"><span>兴趣同好版 · 5 小时前</span><button class="like-btn" type="button" data-like="142">♡ <i>142</i></button></div>
+        </article>
+        <article class="topic" data-cat="城市">
+          <h3><a href="#events">城市同行版发布十二月活动日历，十二座城市同步</a></h3>
+          <p>从城市漫步到公益同行，本月活动日历已上线，成员可查看所在城市的集合时间与参与方式。</p>
+          <div class="row"><span>城市同行版 · 昨天</span><button class="like-btn" type="button" data-like="98">♡ <i>98</i></button></div>
+        </article>
+        <article class="topic" data-cat="回顾">
+          <h3><a href="#story">十年相伴论坛回顾专辑：从第一次见面到第120场活动</a></h3>
+          <p>活动回顾版按年份整理了十年中的关键节点，包含影像、文字与成员留言，适合慢慢翻阅。</p>
+          <div class="row"><span>活动回顾版 · 前天</span><button class="like-btn" type="button" data-like="175">♡ <i>175</i></button></div>
+        </article>
+        <article class="topic" data-cat="兴趣">
+          <h3><a href="#boards">手作小组冬季企划：毛线、纸张与木头的温度</a></h3>
+          <p>手作小组发起冬季创作企划，成员分享材料选择、制作步骤与成品照片，评论区交流热烈。</p>
+          <div class="row"><span>兴趣同好版 · 3 天前</span><button class="like-btn" type="button" data-like="64">♡ <i>64</i></button></div>
+        </article>
+        <article class="topic" data-cat="入口">
+          <h3><a href="#faq">常见问题更新：入口页打不开时先检查这三步</a></h3>
+          <p>新人指引版补充了入口访问的排查方法，包括网络环境、浏览器缓存与地址核对，减少误解。</p>
+          <div class="row"><span>新人指引版 · 3 天前</span><button class="like-btn" type="button" data-like="53">♡ <i>53</i></button></div>
+        </article>
+        <p class="empty-tip" id="emptyTip">该标签下暂时没有话题，换个标签看看吧。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 十年历程 -->
+  <section id="story" class="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Ten Years Together</span>
+        <h2 id="storyTitle">十年相伴，论坛与成员一起走过的路</h2>
+        <p>“十年相伴”不是一句口号，而是由无数个具体的日子组成。春暖花开十年相伴论坛把每一个节点都记录在案，让新加入的朋友也能理解这个社区的来路。</p>
+      </div>
+      <div class="story-grid">
+        <div>
+          <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=900&q=70" alt="春暖花开十年相伴论坛成员在户外活动中合影交流" width="900" height="620" loading="lazy">
+        </div>
+        <ol class="timeline">
+          <li><b>2016 · 初春萌芽</b><span>论坛以小型兴趣交流起步，第一批成员在春日里完成第一次线下见面，确立了友好、真诚的交流基调。</span></li>
+          <li><b>2018 · 版块成形</b><span>相伴日常版与兴趣同好版相继开设，内容从零散分享走向主题化沉淀，官网入口也首次被系统整理。</span></li>
+          <li><b>2021 · 城市同行</b><span>城市同行版上线，十二座城市陆续建立在地交流小组，线上线下形成互补的活动节奏。</span></li>
+          <li><b>2024 · 十年回望</b><span>活动回顾版推出十年专辑，成员共同整理影像与文字，记录第120场同行活动的现场。</span></li>
+          <li><b>2026 · 继续相伴</b><span>春暖花开十年相伴论坛继续优化入口指引与版块体验，把“陪伴”落实到每一次访问与交流中。</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 活动 -->
+  <section id="events" aria-labelledby="eventsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Events</span>
+        <h2 id="eventsTitle">近期线下同行活动，从论坛走到生活里</h2>
+        <p>活动信息由城市同行版统一发布，官网入口页同步展示当期重点场次。参与前请先阅读活动说明，按所在城市报名。</p>
+      </div>
+      <div class="event-list">
+        <article class="event">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="春暖花开十年相伴论坛春季城市漫步活动中的林荫步道" width="700" height="440" loading="lazy">
+          <div class="body">
+            <div class="date">2026.12.13 · 城市漫步</div>
+            <h3>冬日暖阳城市漫步计划</h3>
+            <p>沿河岸步道慢行，沿途设置三个交流点，适合第一次参加论坛活动的朋友。</p>
+          </div>
+        </article>
+        <article class="event">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=70" alt="春暖花开十年相伴论坛兴趣小组围桌交流分享手作作品" width="700" height="440" loading="lazy">
+          <div class="body">
+            <div class="date">2026.12.20 · 兴趣沙龙</div>
+            <h3>冬季手作与阅读沙龙</h3>
+            <p>手作小组与阅读小组联合发起，带上你的作品或一本书，和同好面对面聊聊。</p>
+          </div>
+        </article>
+        <article class="event">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=700&q=70" alt="春暖花开十年相伴论坛公益同行活动现场成员协作" width="700" height="440" loading="lazy">
+          <div class="body">
+            <div class="date">2026.12.27 · 公益同行</div>
+            <h3>年末公益同行日</h3>
+            <p>城市同行版组织的年度公益场次，面向所有成员开放，报名信息见版块置顶。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 入口 -->
+  <section id="portal" aria-labelledby="portalTitle">
+    <div class="wrap">
+      <div class="portal">
+        <div>
+          <h2 id="portalTitle">春暖花开十年相伴论坛官网入口指引</h2>
+          <p>官网入口是论坛对外访问的统一说明页。建议从本站首页进入，再按页面提示前往对应版块；如遇访问异常，可先核对地址、清理缓存或更换浏览器，再回到新人指引版查看最新说明。</p>
+          <div class="portal-actions">
+            <a class="btn btn-primary" href="#topics">进入热门话题</a>
+            <a class="btn btn-ghost" href="#faq">查看入口常见问题</a>
+            <button class="btn btn-ghost" type="button" id="copyBtn" style="background:transparent">复制本页链接</button>
+          </div>
+        </div>
+        <div class="qr">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=260x260&data=https%3A%2F%2Fwww.chunnuanhuakai-forum.example%2F" alt="春暖花开十年相伴论坛官网入口页面二维码" width="260" height="260" loading="lazy">
+          <small>扫码保存入口页面</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于官网入口与社区交流的常见问题</h2>
+        <p>整理新成员最常问的几个问题，点击标题展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">春暖花开十年相伴论坛官网入口在哪里查看？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>官网入口统一在本页“官网入口指引”区域说明。建议收藏本页，再从页面提供的入口前往对应版块，避免因搜索结果的差异造成混淆。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次访问论坛，应该先看哪个版块？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议先浏览新人指引版，其中包含注册流程、版规要点与入口说明；随后可以前往相伴日常版感受社区氛围，再按兴趣进入同好版块。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">入口页面打不开怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以先核对地址是否完整、清理浏览器缓存、更换网络环境或浏览器后重试。若仍无法访问，可回到新人指引版查看最新公告说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参加城市同行版的线下活动？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在城市同行版找到所在城市的置顶活动帖，按帖内说明填写参与信息。活动名额有限，请留意报名截止时间与集合地点说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">论坛对内容发布有哪些基本要求？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>论坛倡导真实、友善、具体的表达，发布内容需与所在版块主题相关，避免重复刷屏与无关推广。具体细则见新人指引版的版规条目。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="comments" aria-labelledby="commentsTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="comment-box">
+        <h3 id="commentsTitle">成员留言 · 说说你与论坛的故事</h3>
+        <form class="comment-input" id="commentForm">
+          <label for="commentName" class="skip">昵称</label>
+          <input id="commentName" type="text" placeholder="你的昵称" maxlength="12" required>
+          <label for="commentText" class="skip">留言内容</label>
+          <input id="commentText" type="text" placeholder="写下一句想说的话…" maxlength="60" required>
+          <button class="btn btn-primary" type="submit" style="padding:10px 22px">发布留言</button>
+        </form>
+        <ul class="comment-list" id="commentList">
+          <li><b>春日来信</b>从入口页找到论坛，再到第一次参加城市漫步，整个过程比想象中顺畅，已经推荐给朋友了。</li>
+          <li><b>慢行客</b>在兴趣同好版认识了现在的摄影搭子，十年相伴这件事，确实能感受到。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>春暖花开十年相伴论坛</h4>
+        <p>十年相伴的社区交流平台，提供官网入口指引、版块导航与线下同行资讯。愿每一次访问，都能遇见温暖的同路人。</p>
+      </div>
+      <div>
+        <h4>快速链接</h4>
+        <a href="#boards">社区版块</a>
+        <a href="#topics">热门话题</a>
+        <a href="#story">十年历程</a>
+        <a href="#events">线下活动</a>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#portal">官网入口指引</a>
+        <a href="#comments">成员留言</a>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <a href="#portal">查看入口说明</a>
+        <a href="#topics">浏览热门话题</a>
+        <a href="#events">报名线下活动</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 春暖花开十年相伴论坛 · 保留所有权利</span>
+      <span>官网入口页面 · 内容以版块实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var topics=document.querySelectorAll('.topic');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var count=0;
+      topics.forEach(function(t){
+        var show=(f==='all'||t.getAttribute('data-cat')===f);
+        t.style.display=show?'':'none';
+        if(show) count++;
+      });
+      emptyTip.style.display=count?'none':'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('i');
+      var base=parseInt(btn.getAttribute('data-like'),10);
+      var on=btn.classList.toggle('on');
+      if(on){
+        num.textContent=base+1;
+        btn.firstChild.textContent='♥ ';
+        showToast('已点赞这个话题');
+      }else{
+        num.textContent=base;
+        btn.firstChild.textContent='♡ ';
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('链接已复制，可分享给朋友');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){showToast('请手动复制浏览器地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('请手动复制浏览器地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var kw=(searchInput.value||'').trim();
+    if(!kw){showToast('请输入要搜索的关键词');return;}
+    var hit=0;
+    topics.forEach(function(t){
+      var text=t.textContent;
+      var show=text.indexOf(kw)>-1;
+      t.style.display=show?'':'none';
+      if(show) hit++;
+    });
+    emptyTip.style.display=hit?'none':'block';
+    chips.forEach(function(c){c.classList.remove('active');});
+    showToast(hit?'找到 '+hit+' 条相关话题':'没有找到相关话题，换个词试试');
+    document.getElementById('topics').scrollIntoView({behavior:'smooth'});
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+
+  /* 评论 */
+  document.getElementById('commentForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('commentName').value.trim();
+    var text=document.getElementById('commentText').value.trim();
+    if(!name||!text){showToast('请填写昵称和留言内容');return;}
+    var li=document.createElement('li');
+    var b=document.createElement('b');
+    b.textContent=name;
+    li.appendChild(b);
+    li.appendChild(document.createTextNode(text));
+    document.getElementById('commentList').prepend(li);
+    document.getElementById('commentText').value='';
+    showToast('留言已发布，感谢分享');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
